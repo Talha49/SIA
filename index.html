@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-slate-50 text-slate-800">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIA Shield Prep - Security Licence Exam Practice</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Prepare for the SIA security licence exam with interactive MCQs. Support for solo studying or pass-and-play duo mode with your friend, including scoreboards, progress bars, and full result breakdowns.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            outfit: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f5f3ff',
+              100: '#ede9fe',
+              200: '#ddd6fe',
+              300: '#c4b5fd',
+              400: '#a78bfa',
+              500: '#8b5cf6',
+              600: '#7c3aed',
+              700: '#6d28d9',
+              800: '#5b21b6',
+              900: '#4c1d95',
+              950: '#2e1065',
+            },
+            dark: {
+              50: '#f8fafc',
+              800: '#1e293b',
+              900: '#0f172a',
+              950: '#020617',
+            }
+          },
+          boxShadow: {
+            'glow-violet': '0 0 20px rgba(139, 92, 246, 0.08)',
+            'glow-emerald': '0 0 20px rgba(16, 185, 129, 0.08)',
+            'glow-rose': '0 0 20px rgba(244, 63, 94, 0.08)',
+          }
+        }
+      }
+    }
+  </script>
+  <style type="text/css">
+    /* Custom scrollbar styling for premium look */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    
+    .light-glass-panel {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+    
+    .light-glass-card {
+      background: rgba(255, 255, 255, 0.5);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(226, 232, 240, 0.6);
+    }
+    
+    #confetti-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 99;
+    }
+  </style>
+</head>
+<body class="h-full font-sans antialiased overflow-x-hidden relative flex flex-col justify-between">
+
+  <!-- Confetti Canvas for Celebrations -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Background Light Glow Orbs -->
+  <div class="absolute top-[-10%] left-[-10%] w-[35rem] h-[35rem] rounded-full bg-brand-400/5 blur-[120px] pointer-events-none"></div>
+  <div class="absolute bottom-[-10%] right-[-10%] w-[40rem] h-[40rem] rounded-full bg-emerald-500/5 blur-[150px] pointer-events-none"></div>
+  <div class="absolute top-[40%] left-[50%] -translate-x-1/2 w-[30rem] h-[30rem] rounded-full bg-indigo-500/5 blur-[130px] pointer-events-none"></div>
+
+  <!-- Header / Navigation -->
+  <header class="w-full py-4 px-6 md:px-12 border-b border-slate-200/80 light-glass-panel z-10 sticky top-0">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center space-x-3 cursor-pointer" onclick="app.showHome()">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-indigo-500 flex items-center justify-center shadow-md shadow-brand-500/20">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-xl font-extrabold font-outfit tracking-wide text-slate-900">
+            SIA SHIELD PREP
+          </h1>
+          <p class="text-[10px] text-brand-600 font-bold tracking-widest uppercase">Exam Success System</p>
+        </div>
+      </div>
+      
+      <!-- Session / Sound Controls -->
+      <div class="flex items-center space-x-3">
+        <!-- Sound Toggle Button -->
+        <button id="sound-toggle-btn" onclick="app.toggleSound()" class="text-xs font-semibold py-2 px-3 bg-white border border-slate-200 rounded-lg hover:bg-slate-50 transition-colors flex items-center space-x-1.5 shadow-sm text-slate-700">
+          <span id="sound-icon">🔊</span>
+          <span id="sound-status-text">Sound: On</span>
+        </button>
+        <span class="hidden md:inline-flex text-xs bg-white px-3 py-2 rounded-lg border border-slate-200 text-slate-600 items-center space-x-1.5 shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span>Modules 1 - 4 Ready</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="flex-grow max-w-7xl w-full mx-auto p-4 md:p-8 z-10 flex flex-col justify-center">
+
+    <!-- HOME VIEW -->
+    <section id="home-view" class="w-full space-y-8 animate-fade-in">
+      
+      <!-- Hero Headline -->
+      <div class="text-center max-w-3xl mx-auto space-y-4 py-4">
+        <span class="px-3 py-1 text-xs font-semibold text-brand-700 bg-brand-50 rounded-full border border-brand-200 inline-block uppercase tracking-wider">
+          💡 Interactive Study Companion
+        </span>
+        <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold font-outfit tracking-tight leading-tight text-slate-900">
+          Pass Your SIA Exam <br class="hidden sm:inline">
+          <span class="bg-clip-text text-transparent bg-gradient-to-r from-brand-600 via-indigo-500 to-emerald-600">
+            With Confidence
+          </span>
+        </h2>
+        <p class="text-slate-600 text-base md:text-lg max-w-xl mx-auto">
+          Prepare by yourself, or turn study night into a game with your friend in Duo Mode. Hear arcade feedback sounds, build correct answer streaks, and master the modules!
+        </p>
+      </div>
+
+      <!-- Settings Board Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        
+        <!-- Left Side: Config Panel (Glass Card) -->
+        <div class="lg:col-span-1 light-glass-panel rounded-2xl p-6 flex flex-col justify-between space-y-6 shadow-sm">
+          <div>
+            <h3 class="text-lg font-bold font-outfit text-slate-900 border-b border-slate-100 pb-3 flex items-center space-x-2">
+              <svg class="w-5 h-5 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+              </svg>
+              <span>Quiz Settings</span>
+            </h3>
+            
+            <div class="mt-5 space-y-6">
+
+
+              <!-- Solo vs Duo Mode Toggle -->
+              <div class="space-y-2.5">
+                <label class="text-xs font-semibold text-slate-500 uppercase tracking-wider block">Players</label>
+                <div class="grid grid-cols-2 gap-2 p-1 bg-slate-100 rounded-xl border border-slate-200/50">
+                  <button id="players-solo-btn" onclick="app.setPlayersMode('solo')" class="py-2.5 px-3 rounded-lg text-sm font-semibold transition-all duration-200 bg-white text-slate-800 shadow-sm border border-slate-200">
+                    Solo Study
+                  </button>
+                  <button id="players-duo-btn" onclick="app.setPlayersMode('duo')" class="py-2.5 px-3 rounded-lg text-sm font-medium transition-all duration-200 text-slate-500 hover:text-slate-800">
+                    Duo Duel (P&P)
+                  </button>
+                </div>
+              </div>
+
+              <!-- Duo Player Names Input -->
+              <div id="duo-names-panel" class="hidden space-y-3 p-3 bg-slate-50 rounded-xl border border-slate-200/80 animate-fade-in">
+                <label class="text-xs font-semibold text-brand-600 uppercase tracking-wider block">Player Names</label>
+                <div class="space-y-2">
+                  <input type="text" id="player1-name-input" placeholder="Your Name" value="Talha" class="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-sm text-slate-800 focus:outline-none focus:border-brand-500 transition-colors shadow-inner">
+                  <input type="text" id="player2-name-input" placeholder="Friend's Name" value="Friend" class="w-full bg-white border border-slate-200 rounded-lg px-3 py-2 text-sm text-slate-800 focus:outline-none focus:border-brand-500 transition-colors shadow-inner">
+                </div>
+              </div>
+
+              <!-- Quiz Length Selection -->
+              <div class="space-y-2.5">
+                <label class="text-xs font-semibold text-slate-500 uppercase tracking-wider block">Questions Limit</label>
+                <div class="grid grid-cols-4 gap-1.5 p-1 bg-slate-100 rounded-xl border border-slate-200/50 text-center">
+                  <button onclick="app.setLimit(10)" id="limit-10" class="py-1.5 rounded-lg text-xs font-medium transition-all duration-150 text-slate-500 hover:text-slate-800">10</button>
+                  <button onclick="app.setLimit(20)" id="limit-20" class="py-1.5 rounded-lg text-xs font-medium transition-all duration-150 text-slate-500 hover:text-slate-800">20</button>
+                  <button onclick="app.setLimit(40)" id="limit-40" class="py-1.5 rounded-lg text-xs font-medium transition-all duration-150 text-slate-500 hover:text-slate-800">40</button>
+                  <button onclick="app.setLimit(0)" id="limit-all" class="py-1.5 rounded-lg text-xs font-semibold bg-white text-slate-800 shadow-sm border border-slate-200">All</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Quick Tips box -->
+          <div class="p-3 bg-brand-50 rounded-xl border border-brand-100">
+            <h4 class="text-xs font-bold text-brand-700 flex items-center space-x-1">
+              <span>🎯 Study Smart</span>
+            </h4>
+            <p class="text-[11px] text-slate-600 mt-1 leading-normal">
+              Practice Mode is great for memorising answers. Switch to Exam Mode to test your final readiness under exam conditions!
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Side: Module Selection Panel (List of modules) -->
+        <div class="lg:col-span-2 space-y-4">
+          <h3 class="text-lg font-bold font-outfit text-slate-900 flex items-center space-x-2 px-1">
+            <svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+            </svg>
+            <span>Select a Module to Start</span>
+          </h3>
+
+          <!-- Module Cards Grid -->
+          <div class="grid grid-cols-1 gap-4">
+            
+            <!-- Module 1 -->
+            <div onclick="app.startQuiz(1)" class="group bg-white border border-slate-200/80 hover:border-brand-500 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md cursor-pointer flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div class="space-y-2">
+                <div class="flex items-center space-x-3">
+                  <span class="px-2.5 py-1 text-xs font-bold text-brand-700 bg-brand-50 rounded-md border border-brand-200">MODULE 1</span>
+                  <span class="text-xs text-slate-500 flex items-center space-x-1">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    <span>60 Questions</span>
+                  </span>
+                </div>
+                <h4 class="text-xl font-bold font-outfit text-slate-900 group-hover:text-brand-600 transition-colors">
+                  Common Security Industry Knowledge
+                </h4>
+                <p class="text-xs text-slate-500 max-w-xl">
+                  SIA rules, Private Security Industry Act, civil & criminal law, data protection, health & safety, emergency procedures, fire safety, and communication skills.
+                </p>
+              </div>
+              <div class="flex items-center justify-end">
+                <div class="w-12 h-12 rounded-xl bg-slate-50 group-hover:bg-brand-600 transition-colors duration-300 flex items-center justify-center text-slate-400 group-hover:text-white border border-slate-200">
+                  <svg class="w-5 h-5 transform group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Module 2 -->
+            <div onclick="app.startQuiz(2)" class="group bg-white border border-slate-200/80 hover:border-brand-500 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md cursor-pointer flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div class="space-y-2">
+                <div class="flex items-center space-x-3">
+                  <span class="px-2.5 py-1 text-xs font-bold text-brand-700 bg-brand-50 rounded-md border border-brand-200">MODULE 2</span>
+                  <span class="text-xs text-slate-500 flex items-center space-x-1">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    <span>52 Questions</span>
+                  </span>
+                </div>
+                <h4 class="text-xl font-bold font-outfit text-slate-900 group-hover:text-brand-600 transition-colors">
+                  Door Supervisor Specialist Role
+                </h4>
+                <p class="text-xs text-slate-500 max-w-xl">
+                  Powers of arrest, use of force, search policies, licensing laws (DPS, Licensing Act 2003), crowd control, drugs awareness, and types of evidence.
+                </p>
+              </div>
+              <div class="flex items-center justify-end">
+                <div class="w-12 h-12 rounded-xl bg-slate-50 group-hover:bg-brand-600 transition-colors duration-300 flex items-center justify-center text-slate-400 group-hover:text-white border border-slate-200">
+                  <svg class="w-5 h-5 transform group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Module 3 -->
+            <div onclick="app.startQuiz(3)" class="group bg-white border border-slate-200/80 hover:border-brand-500 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md cursor-pointer flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div class="space-y-2">
+                <div class="flex items-center space-x-3">
+                  <span class="px-2.5 py-1 text-xs font-bold text-brand-700 bg-brand-50 rounded-md border border-brand-200">MODULE 3</span>
+                  <span class="text-xs text-slate-500 flex items-center space-x-1">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    <span>30 Questions</span>
+                  </span>
+                </div>
+                <h4 class="text-xl font-bold font-outfit text-slate-900 group-hover:text-brand-600 transition-colors">
+                  Conflict Management for Security
+                </h4>
+                <p class="text-xs text-slate-500 max-w-xl">
+                  Escalation stages, Attitude/Behaviour cycle, dynamic risk assessments, body space parameters, de-escalation gifts, contact & cover roles, and incident reporting.
+                </p>
+              </div>
+              <div class="flex items-center justify-end">
+                <div class="w-12 h-12 rounded-xl bg-slate-50 group-hover:bg-brand-600 transition-colors duration-300 flex items-center justify-center text-slate-400 group-hover:text-white border border-slate-200">
+                  <svg class="w-5 h-5 transform group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Module 4 (New!) -->
+            <div onclick="app.startQuiz(4)" class="group bg-white border border-slate-200/80 hover:border-brand-500 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md cursor-pointer flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div class="space-y-2">
+                <div class="flex items-center space-x-3">
+                  <span class="px-2.5 py-1 text-xs font-bold text-brand-700 bg-brand-50 rounded-md border border-brand-200">MODULE 4</span>
+                  <span class="text-xs text-slate-500 flex items-center space-x-1">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    <span>30 Questions</span>
+                  </span>
+                </div>
+                <h4 class="text-xl font-bold font-outfit text-slate-900 group-hover:text-brand-600 transition-colors">
+                  Physical Intervention Skills
+                </h4>
+                <p class="text-xs text-slate-500 max-w-xl">
+                  Restrictive and non-restrictive intervention, positional asphyxiation warning flags, ABD (Acute Behavioural Disturbance), disengagement, and rescue medical positions.
+                </p>
+              </div>
+              <div class="flex items-center justify-end">
+                <div class="w-12 h-12 rounded-xl bg-slate-50 group-hover:bg-brand-600 transition-colors duration-300 flex items-center justify-center text-slate-400 group-hover:text-white border border-slate-200">
+                  <svg class="w-5 h-5 transform group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- QUIZ VIEW -->
+    <section id="quiz-view" class="hidden w-full max-w-4xl mx-auto space-y-6 animate-fade-in">
+      
+      <!-- Top info bar -->
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm">
+        <!-- Module and limit info -->
+        <div>
+          <span id="quiz-module-badge" class="px-2.5 py-1 text-xs font-bold text-brand-700 bg-brand-50 rounded-md border border-brand-200 mr-2">MODULE 1</span>
+          <span id="quiz-title-display" class="text-slate-800 font-semibold text-sm font-outfit">Common Security Knowledge</span>
+        </div>
+        
+        <!-- Score indicators, timer and players status -->
+        <div class="flex flex-wrap items-center gap-3 w-full md:w-auto">
+          <!-- Streak indicator badge -->
+          <div id="quiz-streak-badge" class="hidden flex items-center space-x-1 px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200 text-amber-600 font-bold text-xs shadow-sm">
+            <span>🔥</span>
+            <span id="quiz-streak-val">0</span>
+            <span>Streak!</span>
+          </div>
+
+          <!-- Turn Indicator (only in Duo Mode) -->
+          <div id="quiz-turn-indicator" class="hidden flex items-center space-x-2 px-3 py-1 rounded-lg bg-indigo-50 border border-indigo-100 shadow-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-indigo-500 animate-pulse"></span>
+            <span id="quiz-turn-text" class="text-xs font-bold text-indigo-700">Talha's Turn</span>
+          </div>
+
+          <!-- Score -->
+          <div id="quiz-score-container" class="flex items-center space-x-2 bg-slate-50 px-3 py-1 rounded-lg border border-slate-200 text-xs shadow-sm">
+            <span class="text-slate-500 font-medium">Score:</span>
+            <span id="quiz-score-val" class="text-emerald-600 font-extrabold">0 / 0</span>
+          </div>
+
+          <!-- Timer -->
+          <div class="flex items-center space-x-1.5 bg-slate-50 px-3 py-1 rounded-lg border border-slate-200 text-xs text-slate-700 shadow-sm">
+            <svg class="w-4 h-4 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+            <span id="quiz-timer" class="font-mono font-semibold text-slate-800">00:00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Global Progress Bar -->
+      <div class="space-y-2">
+        <div class="flex justify-between items-center text-xs text-slate-500 px-1">
+          <span id="quiz-progress-text">Question 1 of 10</span>
+          <span id="quiz-progress-percent" class="font-semibold text-brand-600">10% Complete</span>
+        </div>
+        <div class="w-full bg-slate-200 rounded-full h-3 border border-slate-100 overflow-hidden p-0.5 shadow-inner">
+          <div id="quiz-progress-bar" class="bg-gradient-to-r from-brand-600 to-indigo-500 h-1.5 rounded-full transition-all duration-300" style="width: 10%;"></div>
+        </div>
+      </div>
+
+      <!-- Pass & Play Intermission Banner for Duo Mode -->
+      <div id="quiz-intermission-panel" class="hidden bg-white border-2 border-dashed border-indigo-200 rounded-2xl p-8 text-center space-y-4 shadow-md animate-fade-in">
+        <div class="w-16 h-16 bg-indigo-50 text-indigo-600 rounded-full flex items-center justify-center mx-auto text-3xl shadow-sm">🎯</div>
+        <div class="space-y-2">
+          <h3 class="text-xl font-bold text-slate-900 font-outfit">Turn Handover</h3>
+          <p class="text-sm text-slate-600 max-w-md mx-auto">
+            Please hand the device to <strong id="intermission-next-player" class="text-indigo-600">Player 2</strong> for the next question!
+          </p>
+        </div>
+        <div class="pt-2">
+          <button onclick="app.resumeQuizFromIntermission()" class="py-2.5 px-6 bg-brand-600 hover:bg-brand-500 text-white rounded-xl font-bold shadow-md shadow-brand-100 transition-colors">
+            I am Ready!
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Question Display Card -->
+      <div id="quiz-question-card" class="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 relative overflow-hidden shadow-sm">
+        <div class="space-y-3">
+          <!-- Question Index Badge -->
+          <div class="inline-block text-xs font-bold font-outfit uppercase tracking-widest text-brand-600 bg-brand-50 border border-brand-100 px-2 py-0.5 rounded">
+            Question <span id="quiz-q-num">1</span>
+          </div>
+
+          <!-- Question text -->
+          <h3 id="quiz-question-text" class="text-lg md:text-xl lg:text-2xl font-bold text-slate-900 leading-relaxed font-outfit">
+            What is the maximum fine for working as a security operative without an SIA licence?
+          </h3>
+        </div>
+
+        <!-- Options Container -->
+        <div id="quiz-options-container" class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+          <!-- Dynamic options buttons will go here -->
+        </div>
+
+      </div>
+
+      <!-- Action Panel Buttons -->
+      <div id="quiz-action-panel" class="flex flex-col sm:flex-row gap-4 sm:justify-between sm:items-center">
+        <button onclick="app.confirmQuit()" class="w-full sm:w-auto justify-center py-2.5 px-5 rounded-xl text-sm font-semibold border border-slate-200 bg-white hover:bg-slate-50 text-rose-600 hover:border-rose-350 transition-all duration-200 flex items-center space-x-2 shadow-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+          <span>Quit Quiz</span>
+        </button>
+
+        <div class="flex items-center justify-between sm:justify-end gap-2 sm:gap-3 w-full sm:w-auto">
+          <button id="quiz-prev-btn" onclick="app.prevQuestion()" class="py-2.5 px-4 rounded-xl text-sm font-semibold border border-slate-200 bg-white hover:bg-slate-50 text-slate-555 hover:border-slate-350 transition-all duration-200 shadow-sm flex items-center space-x-1.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+            <span>Back</span>
+          </button>
+          <button id="quiz-skip-btn" onclick="app.skipQuestion()" class="py-2.5 px-4 rounded-xl text-sm font-semibold border border-slate-200 bg-white hover:bg-slate-50 text-slate-555 hover:border-slate-350 transition-all duration-200 shadow-sm">
+            Skip
+          </button>
+          <button id="quiz-next-btn" onclick="app.nextQuestion()" disabled class="flex-grow sm:flex-grow-0 justify-center py-2.5 px-5 sm:px-6 rounded-xl text-sm font-semibold bg-slate-100 text-slate-400 cursor-not-allowed border border-slate-200/50 transition-all duration-200 shadow-sm flex items-center space-x-2">
+            <span>Next Question</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS VIEW -->
+    <section id="results-view" class="hidden w-full max-w-4xl mx-auto space-y-8 animate-fade-in pb-16">
+      
+      <!-- Congratulations Banner Card -->
+      <div class="bg-white border border-slate-200 rounded-2xl p-8 relative overflow-hidden text-center space-y-6 shadow-sm">
+        
+        <!-- Trophy Banner -->
+        <div class="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-tr from-brand-600 to-indigo-500 flex items-center justify-center shadow-md shadow-brand-500/20">
+          <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+          </svg>
+        </div>
+
+        <div class="space-y-2">
+          <h2 class="text-3xl md:text-4xl font-extrabold font-outfit text-slate-900">Quiz Completed!</h2>
+          <p id="results-headline-message" class="text-slate-600 text-sm md:text-base max-w-md mx-auto">
+            You have completed all questions in this module. Great efforts! Review your answers below.
+          </p>
+        </div>
+
+        <!-- Radial progress ring and score breakdown -->
+        <div class="flex flex-col md:flex-row justify-center items-center gap-8 py-4">
+          
+          <!-- Circle progress -->
+          <div class="relative w-36 h-36 flex items-center justify-center">
+            <svg class="w-full h-full transform -rotate-90">
+              <circle cx="72" cy="72" r="62" stroke="#e2e8f0" stroke-width="12" fill="transparent" class="transition-all duration-300"></circle>
+              <circle id="results-circle-bar" cx="72" cy="72" r="62" stroke="#7c3aed" stroke-width="12" fill="transparent" stroke-dasharray="389.5" stroke-dashoffset="100" stroke-linecap="round" class="transition-all duration-1000 ease-out"></circle>
+            </svg>
+            <div class="absolute flex flex-col items-center">
+              <span id="results-percent-val" class="text-3xl font-extrabold font-outfit text-slate-900">78%</span>
+              <span class="text-[10px] text-slate-500 uppercase tracking-widest font-semibold">Score</span>
+            </div>
+          </div>
+
+          <!-- Standard Stats / duo comparison -->
+          <div id="results-stats-panel" class="text-left space-y-3 min-w-[200px]">
+            <div class="flex justify-between items-center text-sm border-b border-slate-100 pb-2">
+              <span class="text-slate-500 font-medium">Total Score:</span>
+              <span id="results-score-text" class="text-emerald-600 font-bold font-outfit text-base">15 / 20</span>
+            </div>
+            <div class="flex justify-between items-center text-sm border-b border-slate-100 pb-2">
+              <span class="text-slate-500 font-medium">Time Spent:</span>
+              <span id="results-time-text" class="text-slate-800 font-mono font-medium">04:32</span>
+            </div>
+            <div class="flex justify-between items-center text-sm">
+              <span class="text-slate-500 font-medium">Accuracy Rank:</span>
+              <span id="results-rank-text" class="text-brand-600 font-bold font-outfit">SIA Ready</span>
+            </div>
+          </div>
+
+          <!-- Duo stats comparison (hidden by default) -->
+          <div id="results-duo-panel" class="hidden w-full max-w-md bg-slate-50 p-4 rounded-xl border border-slate-200/80 text-left space-y-4 shadow-inner">
+            <h4 class="text-sm font-bold text-indigo-700 uppercase tracking-wider text-center border-b border-slate-200 pb-2">⚔️ Head-to-Head Duel</h4>
+            <div class="grid grid-cols-2 gap-4">
+              <!-- Player 1 stats -->
+              <div class="p-3 bg-white rounded-lg border border-slate-200 text-center shadow-sm">
+                <p id="results-duo-p1-name" class="font-bold text-slate-850 text-sm">Talha</p>
+                <p id="results-duo-p1-score" class="text-2xl font-extrabold text-indigo-600 mt-1">12/15</p>
+                <p id="results-duo-p1-percent" class="text-xs text-slate-500">80% Accuracy</p>
+              </div>
+              <!-- Player 2 stats -->
+              <div class="p-3 bg-white rounded-lg border border-slate-200 text-center shadow-sm">
+                <p id="results-duo-p2-name" class="font-bold text-slate-850 text-sm">Ali</p>
+                <p id="results-duo-p2-score" class="text-2xl font-extrabold text-emerald-600 mt-1">14/15</p>
+                <p id="results-duo-p2-percent" class="text-xs text-slate-500">93% Accuracy</p>
+              </div>
+            </div>
+            <div class="text-center">
+              <span id="results-duo-winner-banner" class="px-4 py-1.5 bg-emerald-50 border border-emerald-250 text-emerald-700 text-xs font-bold rounded-full inline-block shadow-sm">
+                🏆 Ali is the Security Master!
+              </span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Action options -->
+        <div class="flex flex-wrap justify-center gap-4 pt-2">
+          <button onclick="app.restartQuiz()" class="py-2.5 px-6 rounded-xl text-sm font-semibold bg-brand-600 hover:bg-brand-500 text-white transition-all duration-200 shadow-md shadow-brand-100 flex items-center space-x-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 8H18.2"></path></svg>
+            <span>Retake Module</span>
+          </button>
+          <button onclick="app.showHome()" class="py-2.5 px-6 rounded-xl text-sm font-semibold border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 transition-all duration-200 shadow-sm flex items-center space-x-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+            <span>Back to Modules</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Detailed Review Panel -->
+      <div class="space-y-4">
+        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 px-2">
+          <div>
+            <h3 class="text-xl font-bold font-outfit text-slate-900 flex items-center space-x-2">
+              <span>Detailed Question Review</span>
+            </h3>
+            <p class="text-xs text-slate-500 mt-0.5">Analyze and learn from your correct and incorrect submissions</p>
+          </div>
+          
+          <!-- Filters tab -->
+          <div class="flex p-0.5 bg-slate-200/60 border border-slate-200 rounded-lg text-xs shadow-inner">
+            <button onclick="app.setReviewFilter('all')" id="filter-all-btn" class="px-3 py-1.5 rounded-md font-semibold bg-white text-slate-800 shadow-sm">All</button>
+            <button onclick="app.setReviewFilter('incorrect')" id="filter-incorrect-btn" class="px-3 py-1.5 rounded-md font-semibold text-slate-500 hover:text-slate-800">Incorrect Only</button>
+            <button onclick="app.setReviewFilter('correct')" id="filter-correct-btn" class="px-3 py-1.5 rounded-md font-semibold text-slate-500 hover:text-slate-800">Correct Only</button>
+          </div>
+        </div>
+
+        <!-- Scrollable Questions Checklist -->
+        <div id="results-review-container" class="space-y-4">
+          <!-- Dynamic review cards will be built here -->
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Confirm Exit Modal Dialog -->
+  <div id="confirm-modal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center z-50 p-4">
+    <div class="bg-white max-w-sm w-full rounded-2xl p-6 shadow-2xl space-y-4 border border-slate-200 transform scale-95 transition-all duration-300">
+      <div class="w-12 h-12 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center mx-auto text-xl font-bold">⚠️</div>
+      <div class="text-center space-y-1.5">
+        <h4 class="text-lg font-bold font-outfit text-slate-900">Quit Quiz?</h4>
+        <p class="text-xs text-slate-500 leading-relaxed">
+          Are you sure you want to exit? Your progress and results for this active attempt will be lost.
+        </p>
+      </div>
+      <div class="grid grid-cols-2 gap-3 pt-2">
+        <button onclick="app.closeQuitModal()" class="py-2.5 px-4 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-600 transition-colors border border-slate-200/50">
+          Cancel
+        </button>
+        <button onclick="app.executeQuit()" class="py-2.5 px-4 rounded-xl text-xs font-semibold bg-rose-600 hover:bg-rose-500 text-white transition-colors shadow-sm">
+          Yes, Quit
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="w-full py-6 px-6 text-center border-t border-slate-200 text-xs text-slate-500 light-glass-panel">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <div>
+        <p>© 2026 SIA Shield Prep. Designed for your Security Guarding and Door Supervision Exam.</p>
+      </div>
+      <div class="flex space-x-4">
+        <span>Accurate, Brief, Clear (A.B.C.)</span>
+        <span>•</span>
+        <span>Find, Inform, Restrict, Evacuate (F.I.R.E.)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Import -->
+  <script defer src="app.js"></script>
+</body>
+</html>

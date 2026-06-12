@@ -1,0 +1,612 @@
+[
+  {
+    "question": "What is the maximum fine for working as a security operative without an SIA licence?",
+    "options": [
+      "£1,000",
+      "£2,500",
+      "£5,000",
+      "£10,000"
+    ],
+    "correctAnswer": "£5,000"
+  },
+  {
+    "question": "What is the maximum prison sentence that can be given for working without an SIA licence?",
+    "options": [
+      "3 months",
+      "6 months",
+      "12 months",
+      "2 years"
+    ],
+    "correctAnswer": "6 months"
+  },
+  {
+    "question": "Which security role involves guarding premises against unauthorised access, outbreaks of disorder, theft, or damage?",
+    "options": [
+      "Key holding operative",
+      "CCTV operator",
+      "Close protection operative",
+      "Security officer (guarding)"
+    ],
+    "correctAnswer": "Security officer (guarding)"
+  },
+  {
+    "question": "SIA licences for individual security operatives are normally valid for how long before renewal?",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "5 years"
+    ],
+    "correctAnswer": "3 years"
+  },
+  {
+    "question": "Vehicle immobilisation licensing is currently only regulated by the SIA in which region?",
+    "options": [
+      "England",
+      "Scotland",
+      "Wales",
+      "Northern Ireland"
+    ],
+    "correctAnswer": "Northern Ireland"
+  },
+  {
+    "question": "What are the three main ways that security provision can be delivered to clients?",
+    "options": [
+      "Manned security, physical security, and systems",
+      "Guarding, key holding, and patrolling",
+      "CCTV, body-worn cameras, and alarms",
+      "Public, private, and hybrid security"
+    ],
+    "correctAnswer": "Manned security, physical security, and systems"
+  },
+  {
+    "question": "What is the standard of proof required in civil law courts?",
+    "options": [
+      "Beyond reasonable doubt",
+      "On the balance of probabilities",
+      "Clear and convincing evidence",
+      "Absolute certainty"
+    ],
+    "correctAnswer": "On the balance of probabilities"
+  },
+  {
+    "question": "What is the standard of proof required in criminal law courts?",
+    "options": [
+      "On the balance of probabilities",
+      "Beyond reasonable doubt",
+      "On a prima facie basis",
+      "Reasonable suspicion"
+    ],
+    "correctAnswer": "Beyond reasonable doubt"
+  },
+  {
+    "question": "In Scotland, the civil wrong known as slander in England is referred to as what?",
+    "options": [
+      "Libel",
+      "Malicious mischief",
+      "Defamation",
+      "Trespass"
+    ],
+    "correctAnswer": "Defamation"
+  },
+  {
+    "question": "Which statement is true regarding standard trespass on private property?",
+    "options": [
+      "It is automatically a serious criminal offence",
+      "It is not normally a criminal offence but can be actionable through civil courts",
+      "Security operatives can immediately lock trespassers in a room as punishment",
+      "It allows security staff to use unlimited force without warning"
+    ],
+    "correctAnswer": "It is not normally a chemical offence but can be actionable through civil courts"
+  },
+  {
+    "question": "What does the acronym 'REACT' stand for when dealing with the removal of a trespasser?",
+    "options": [
+      "Respond, Evaluate, Act, Control, Terminate",
+      "Request, Explain, Appeal, Confirm, Take action (eject)",
+      "Report, Escort, Arrest, Caution, Transfer",
+      "Remove, Enforce, Advise, Check, Track"
+    ],
+    "correctAnswer": "Request, Explain, Appeal, Confirm, Take action (eject)"
+  },
+  {
+    "question": "Which piece of legislation governs criminal discrimination and establishes 'protected characteristics'?",
+    "options": [
+      "The Human Rights Act 1998",
+      "The Private Security Industry Act 2001",
+      "The Equality Act 2010",
+      "The Data Protection Act 2018"
+    ],
+    "correctAnswer": "The Equality Act 2010"
+  },
+  {
+    "question": "How many 'protected characteristics' are explicitly prohibited from discrimination under the Equality Act?",
+    "options": [
+      "6",
+      "7",
+      "9",
+      "12"
+    ],
+    "correctAnswer": "9"
+  },
+  {
+    "question": "What type of discrimination occurs when a company policy applies to everyone but particularly disadvantages people who share a protected characteristic?",
+    "options": [
+      "Direct discrimination",
+      "Indirect discrimination",
+      "Prejudiced harassment",
+      "Systemic stereotyping"
+    ],
+    "correctAnswer": "Indirect discrimination"
+  },
+  {
+    "question": "How many core principles form the foundation of data protection under the Data Protection Act 2018?",
+    "options": [
+      "3 principles",
+      "6 principles",
+      "8 principles",
+      "10 principles"
+    ],
+    "correctAnswer": "6 principles"
+  },
+  {
+    "question": "What are a set of site-specific written guidelines outlining what security needs to do and how it should be done?",
+    "options": [
+      "SIA Code of Behaviour",
+      "Assignment Instructions (A.I.s)",
+      "RIDDOR Guidelines",
+      "Escalation Procedures"
+    ],
+    "correctAnswer": "Assignment Instructions (A.I.s)"
+  },
+  {
+    "question": "Because Assignment Instructions (A.I.s) contain critical site risks and security layouts, how must they be treated?",
+    "options": [
+      "They are public information to be shared online",
+      "They are confidential documents that must be kept secure",
+      "They should be destroyed at the end of every individual shift",
+      "They are optional reading guidelines"
+    ],
+    "correctAnswer": "They are confidential documents that must be kept secure"
+  },
+  {
+    "question": "Under data protection rules, what approval specifies the declared time that CCTV footage can be retained before being over-recorded?",
+    "options": [
+      "SIA approval",
+      "HSE notification",
+      "ICO (Information Commissioner's Office) approval",
+      "PACE warrant"
+    ],
+    "correctAnswer": "ICO approval"
+  },
+  {
+    "question": "Which of the following is a requirement for a security operative using a Body-Worn Camera (BWC)?",
+    "options": [
+      "They must hold a specialized CCTV operator licence",
+      "The camera must be hidden from public view to collect secret evidence",
+      "The camera must be clearly visible to the person(s) it is recording",
+      "They can stream the footage directly onto social media accounts"
+    ],
+    "correctAnswer": "The camera must be clearly visible to the person(s) it is recording"
+  },
+  {
+    "question": "Under Section 24a of the Police and Criminal Evidence Act 1984, an individual who is not a constable may arrest anyone who is in the act of committing what type of offence?",
+    "options": [
+      "Any civil breach",
+      "An indictable offence",
+      "A summary offence",
+      "A minor contract dispute"
+    ],
+    "correctAnswer": "An indictable offence"
+  },
+  {
+    "question": "What is the legal definition of 'indictable offences'?",
+    "options": [
+      "Minor offences resolved entirely outside of the legal system",
+      "Serious offences that may be tried at a Crown Court",
+      "Civil disputes between private businesses",
+      "Any issue involving a standard breach of the peace"
+    ],
+    "correctAnswer": "Serious offences that may be tried at a Crown Court"
+  },
+  {
+    "question": "Which of the following is a valid statutory reason for a citizen's arrest to be executed under PACE?",
+    "options": [
+      "To recover a minor civil debt from a customer",
+      "To prevent the person from causing physical injury to themselves or others",
+      "To punish the individual immediately on behalf of the company",
+      "To force the individual to sign a formal confession statement"
+    ],
+    "correctAnswer": "To prevent the person from causing physical injury to themselves or others"
+  },
+  {
+    "question": "What is a key procedural rule a security operative must follow while performing an arrest?",
+    "options": [
+      "They must read the official police caution to the suspect",
+      "They must use everyday words and NOT caution the suspect",
+      "They must immediately transport the suspect to the nearest police station themselves",
+      "They must interrogate the suspect about their criminal history"
+    ],
+    "correctAnswer": "They must use everyday words and NOT caution the suspect"
+  },
+  {
+    "question": "Who is responsible for the welfare of an arrested person until the police arrive at the scene?",
+    "options": [
+      "The suspect themselves",
+      "The emergency services operator",
+      "The security operative who effected the arrest",
+      "The local authority environmental health practitioner"
+    ],
+    "correctAnswer": "The security operative who effected the arrest"
+  },
+  {
+    "question": "What does common law self-defence permit if a person holds an honest belief that they or another are in imminent danger?",
+    "options": [
+      "The use of any amount of unlimited force, including lethal retaliation",
+      "The use of such force as is reasonable and necessary to avert the danger",
+      "Immediate arrest without notifying the police",
+      "The use of an offensive weapon to clear the area"
+    ],
+    "correctAnswer": "The use of such force as is reasonable and necessary to avert the danger"
+  },
+  {
+    "question": "Which act gives everyone, including door supervisors, the authority to use reasonable force in the prevention of crime or in effecting a lawful arrest?",
+    "options": [
+      "Health and Safety at Work etc. Act 1974",
+      "Police and Criminal Evidence Act 1984",
+      "Criminal Law Act 1967 (Section 3)",
+      "Private Security Industry Act 2001"
+    ],
+    "correctAnswer": "Criminal Law Act 1967 (Section 3)"
+  },
+  {
+    "question": "What is defined as 'a moral or legal obligation to ensure the health, safety and welfare of others'?",
+    "options": [
+      "Prejudice mitigation",
+      "Duty of care",
+      "SIA Code of Conduct",
+      "Statutory privilege"
+    ],
+    "correctAnswer": "Duty of care"
+  },
+  {
+    "question": "In health and safety terms, what is the definition of a 'Hazard'?",
+    "options": [
+      "The statistical likelihood of an injury occurring",
+      "Something with the potential to cause harm",
+      "The financial cost of a workplace accident",
+      "A protective safety sign display"
+    ],
+    "correctAnswer": "Something with the potential to cause harm"
+  },
+  {
+    "question": "In health and safety terms, what is the definition of 'Risk'?",
+    "options": [
+      "Any physical object located in a workplace corridor",
+      "The likelihood of harm occurring from a hazard",
+      "An inspection carried out by the HSE",
+      "The weight of a load during manual lifting"
+    ],
+    "correctAnswer": "The likelihood of harm occurring from a hazard"
+  },
+  {
+    "question": "How many formal steps are there to carrying out a workplace risk assessment?",
+    "options": [
+      "3 steps",
+      "5 steps",
+      "7 steps",
+      "10 steps"
+    ],
+    "correctAnswer": "5 steps"
+  },
+  {
+    "question": "What does the acronym 'LITE' stand for when assessing the risks of a manual handling task?",
+    "options": [
+      "Location, Injury, Time, Emergency",
+      "Load, Individual, Task, Environment",
+      "Lifting, Inspection, Training, Equipment",
+      "Legal, Internal, Technical, Environmental"
+    ],
+    "correctAnswer": "Load, Individual, Task, Environment"
+  },
+  {
+    "question": "Which type of safety sign features a red circle with a crossbar and indicates that an action is forbidden?",
+    "options": [
+      "Mandatory sign",
+      "Safe condition sign",
+      "Warning sign",
+      "Prohibition sign"
+    ],
+    "correctAnswer": "Prohibition sign"
+  },
+  {
+    "question": "Which type of safety sign is circular and blue, meaning that you must carry out a specific action (e.g., 'Fire door keep shut')?",
+    "options": [
+      "Prohibition sign",
+      "Mandatory sign",
+      "Warning sign",
+      "Fire safety sign"
+    ],
+    "correctAnswer": "Mandatory sign"
+  },
+  {
+    "question": "What color and shape are standard 'Warning signs' that indicate a specific danger like high voltage or slippery surfaces?",
+    "options": [
+      "Green rectangles",
+      "Blue circles",
+      "Yellow triangles with black borders",
+      "Red squares"
+    ],
+    "correctAnswer": "Yellow triangles with black borders"
+  },
+  {
+    "question": "What color and shape are 'Safe condition signs' that point out escape routes or first aid locations?",
+    "options": [
+      "Green squares or rectangles",
+      "Red circles",
+      "Yellow triangles",
+      "Blue squares"
+    ],
+    "correctAnswer": "Green squares or rectangles"
+  },
+  {
+    "question": "What does the abbreviation 'RIDDOR' stand for in health and safety legislation?",
+    "options": [
+      "Reporting of Injuries, Diseases and Dangerous Occurrences Regulations",
+      "Regional Inspections for Dangerous Drugs and Organised Risks",
+      "Rules for Individual Defence and Domestic Organised Rescue",
+      "Recording of Incidents, Damages and Domestic Operational Risks"
+    ],
+    "correctAnswer": "Reporting of Injuries, Diseases and Dangerous Occurrences Regulations"
+  },
+  {
+    "question": "What three components form the 'Fire Triangle' required for a fire to start and survive?",
+    "options": [
+      "Fuel, Carbon Dioxide, Spark",
+      "Heat, Fuel, Oxygen",
+      "Wood, Chemical, Friction",
+      "Ignition, Smoke, Ventilation"
+    ],
+    "correctAnswer": "Heat, Fuel, Oxygen"
+  },
+  {
+    "question": "Under the standard fire classifications, what materials are involved in a 'Class A' fire?",
+    "options": [
+      "Flammable liquids like petrol and solvents",
+      "Flammable gases like butane and propane",
+      "Ordinary combustibles like paper, wood, textiles, and plastics",
+      "Cooking oils and deep fats"
+    ],
+    "correctAnswer": "Ordinary combustibles like paper, wood, textiles, and plastics"
+  },
+  {
+    "question": "What types of materials are involved in a 'Class B' fire?",
+    "options": [
+      "Flammable liquids like petrol, oil, paints, and solvents",
+      "Combustible metals like magnesium",
+      "Electrical switchgear equipment",
+      "Textiles and rubber fabrics"
+    ],
+    "correctAnswer": "Flammable liquids like petrol, oil, paints, and solvents"
+  },
+  {
+    "question": "A 'Class F' fire involves which of the following materials?",
+    "options": [
+      "Flammable gases",
+      "Combustible metals",
+      "Cooking oils and fats",
+      "Wood and cardboard panels"
+    ],
+    "correctAnswer": "Cooking oils and fats"
+  },
+  {
+    "question": "Which type of fire extinguisher is explicitly suitable for tackling a Class A fire but highly dangerous if sprayed onto electrical equipment?",
+    "options": [
+      "Carbon Dioxide (CO2)",
+      "Water",
+      "Wet Chemical",
+      "Dry Powder"
+    ],
+    "correctAnswer": "Water"
+  },
+  {
+    "question": "What fire suppression media is most commonly used in automated 'flooding systems' designed for unoccupied server rooms or archives?",
+    "options": [
+      "Mains running water",
+      "Wet chemical foam",
+      "Carbon Dioxide (CO2)",
+      "Dry metal powder"
+    ],
+    "correctAnswer": "Carbon Dioxide (CO2)"
+  },
+  {
+    "question": "According to the general rule of thumb, you should NOT attempt to fight a workplace fire with a portable extinguisher if it is larger than what?",
+    "options": [
+      "A small wastepaper bin",
+      "A standard office desk",
+      "A delivery vehicle",
+      "The entire room width"
+    ],
+    "correctAnswer": "A small wastepaper bin"
+  },
+  {
+    "question": "What does the acronym 'FIRE' represent when discovering a fire emergency?",
+    "options": [
+      "Fight, Isolate, Report, Evacuate",
+      "Find, Inform, Restrict, Evacuate (or extinguish if safe)",
+      "Focus, Ignite, Rescue, Emergency services",
+      "Fast alarm, Internal check, Radio team, Exit"
+    ],
+    "correctAnswer": "Find, Inform, Restrict, Evacuate (or extinguish if safe)"
+  },
+  {
+    "question": "What is the key functional difference between a wet riser system and a dry riser system?",
+    "options": [
+      "Wet risers use chemicals; dry risers use standard water",
+      "Wet risers have water in the pipes at all times; dry risers must be activated manually to send water up",
+      "Wet risers are built outside; dry risers are strictly built inside elevator shafts",
+      "Wet risers are automated; dry risers require buckets to be filled manually"
+    ],
+    "correctAnswer": "Wet risers have water in the pipes at all times; dry risers must be activated manually to send water up"
+  },
+  {
+    "question": "What is the definition of 'Invacuation' (also known as lockdown)?",
+    "options": [
+      "The orderly process of completely emptying a building of all people",
+      "The controlled process of getting people into safe premises due to an external threat outside",
+      "The system used to transfer prisoners between secure vehicles",
+      "A training drill executed exclusively online"
+    ],
+    "correctAnswer": "The controlled process of getting people into safe premises due to an external threat outside"
+  },
+  {
+    "question": "What are the three core elements that make up the composition of face-to-face human communication?",
+    "options": [
+      "Writing, grammar, and vocabulary",
+      "Words, tone, and body language",
+      "Alarms, signals, and radio frequencies",
+      "Assertiveness, aggression, and passivity"
+    ],
+    "correctAnswer": "Words, tone, and body language"
+  },
+  {
+    "question": "What type of customer care division includes colleagues, supervisors, and managers working within your own company on the same site?",
+    "options": [
+      "External customers",
+      "Indirect consumers",
+      "Internal customers",
+      "Subcontracted public"
+    ],
+    "correctAnswer": "Internal customers"
+  },
+  {
+    "question": "What is the NATO phonetic alphabet translation for the letters 'P', 'B', 'C', and 'D'?",
+    "options": [
+      "Peter, Bravo, Charlie, David",
+      "Papa, Bravo, Charlie, Delta",
+      "Papa, Blue, Cooper, Delta",
+      "Poland, Brazil, Canada, Denmark"
+    ],
+    "correctAnswer": "Papa, Bravo, Charlie, Delta"
+  },
+  {
+    "question": "All formal written communications and incident reports completed by a security operative must follow which fundamental rule?",
+    "options": [
+      "They must be written in direct creative prose",
+      "They must be Accurate, Brief, and Clear (A.B.C.)",
+      "They must express deep personal opinions and theories",
+      "They must be published to social media platforms immediately"
+    ],
+    "correctAnswer": "They must be Accurate, Brief, and Clear (A.B.C.)"
+  },
+  {
+    "question": "Which of the following represents a strict rule for maintaining an official pocket notebook?",
+    "options": [
+      "Pages may be torn out if a mistake is made",
+      "Blank spaces can be left between separate entries",
+      "No erasers, no overwriting, and no tearing out of leaves (pages)",
+      "Notes must be written in pencil so they can be altered later"
+    ],
+    "correctAnswer": "No erasers, no overwriting, and no tearing out of leaves (pages)"
+  },
+  {
+    "question": "What piece of legislation contains the statutory rules governing statement writing and the presentation of evidence for court?",
+    "options": [
+      "The Criminal Law Act 1967",
+      "The Health and Safety at Work Act 1974",
+      "The Police and Criminal Evidence Act 1984 (PACE)",
+      "The Private Security Industry Act 2001"
+    ],
+    "correctAnswer": "The Police and Criminal Evidence Act 1984 (PACE)"
+  },
+  {
+    "question": "What national counter-terrorism threat level indicates that 'an attack is highly likely in the near future'?",
+    "options": [
+      "Substantial",
+      "Severe",
+      "Critical",
+      "Moderate"
+    ],
+    "correctAnswer": "Critical"
+  },
+  {
+    "question": "What national counter-terrorism threat level indicates that 'an attack is highly likely' (but not necessarily in the near future)?",
+    "options": [
+      "Critical",
+      "Severe",
+      "Substantial",
+      "Moderate"
+    ],
+    "correctAnswer": "Severe"
+  },
+  {
+    "question": "What protocol is used to evaluate whether an unattended item or package left at a venue is genuinely suspicious?",
+    "options": [
+      "The REACT protocol",
+      "The LITE handling checklist",
+      "The HOT protocol (Hidden, Obviously suspicious, Typical)",
+      "The A.B.C. verification scale"
+    ],
+    "correctAnswer": "The HOT protocol (Hidden, Obviously suspicious, Typical)"
+  },
+  {
+    "question": "What are the '4 Cs' that security teams must remember when managing a confirmed suspicious package?",
+    "options": [
+      "Check, Clear, Call, Cancel",
+      "Confirm, Clear, Communicate, Control",
+      "Contain, Cordon, Caution, Capture",
+      "Collect, Conceal, Carry, Coordinate"
+    ],
+    "correctAnswer": "Confirm, Clear, Communicate, Control"
+  },
+  {
+    "question": "What safe distance cordon must be cleared around a small suspicious package or item?",
+    "options": [
+      "15m",
+      "50m",
+      "100m",
+      "400m"
+    ],
+    "correctAnswer": "100m"
+  },
+  {
+    "question": "To prevent accidental detonation via radio frequencies, you must NOT use communication devices within what distance of a suspicious package?",
+    "options": [
+      "5m",
+      "15m",
+      "50m",
+      "100m"
+    ],
+    "correctAnswer": "15m"
+  },
+  {
+    "question": "What term describes the activities performed by terrorists when visiting potential targets to gather information and identify structural vulnerabilities?",
+    "options": [
+      "Marauding tracking",
+      "Hostile reconnaissance",
+      "Indirect discrimination",
+      "Tactical mapping"
+    ],
+    "correctAnswer": "Hostile reconnaissance"
+  },
+  {
+    "question": "What are the four primary medical aims of administering first aid?",
+    "options": [
+      "Preserve life, prevent condition worsening, promote recovery, obtain qualified assistance",
+      "Diagnose illness, dispense medication, operate equipment, perform surgery",
+      "Control crowds, preserve crime scenes, complete logbooks, contact relatives",
+      "Manage shock, execute restraint, apply cordons, clear access routes"
+    ],
+    "correctAnswer": "Preserve life, prevent condition worsening, promote recovery, obtain qualified assistance"
+  },
+  {
+    "question": "What phone number should be dialed to pass non-urgent information or suspicions regarding ongoing terrorism to the counter-terrorism police hotline?",
+    "options": [
+      "101",
+      "999",
+      "0800 789321",
+      "0800 405040"
+    ],
+    "correctAnswer": "0800 789321"
+  }
+]

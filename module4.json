@@ -1,0 +1,302 @@
+[
+  {
+    "question": "What is the formal definition of physical intervention provided in the module?",
+    "options": [
+      "The use of direct or indirect force (bodily, physical or mechanical) to limit another person's movement",
+      "The verbal instruction given to a trespasser to exit private property borders immediately",
+      "An emergency medical resuscitation procedure performed strictly by designated first-aiders",
+      "A proactive customer service greeting style used at a high-profile admission point"
+    ],
+    "correctAnswer": "The use of direct or indirect force (bodily, physical or mechanical) to limit another person's movement"
+  },
+  {
+    "question": "Which of the following describes the specific types of physical intervention techniques taught on this highfield course?",
+    "options": [
+      "Restrictive, pain-compliant, and high-level containment",
+      "Non-restrictive, non-aggressive, low-level, and non-pain compliant",
+      "Mechanical, isolating, and forceful takedown methods",
+      "Punitive, high-impact, and defensive weapon counters"
+    ],
+    "correctAnswer": "Non-restrictive, non-aggressive, low-level, and non-pain compliant"
+  },
+  {
+    "question": "What type of physical intervention technique is 'disengagement' classified as under this module?",
+    "options": [
+      "A restrictive technique",
+      "A non-restrictive technique",
+      "A mechanical containment procedure",
+      "A primary environmental control"
+    ],
+    "correctAnswer": "A non-restrictive technique"
+  },
+  {
+    "question": "Seclusion, physical containment, and mechanical restraint are examples of what type of techniques?",
+    "options": [
+      "Non-restrictive techniques",
+      "Restrictive techniques",
+      "Defensive non-force skills",
+      "Primary structural controls"
+    ],
+    "correctAnswer": "Restrictive techniques"
+  },
+  {
+    "question": "What is a potential professional or legal consequence if a door supervisor uses physical force improperly?",
+    "options": [
+      "Civil actions, criminal proceedings, and the loss of their SIA licence",
+      "An automatic promotion within the regional security sector team",
+      "A standard fixed penalty notice issued exclusively to the customer",
+      "Exemption from completing individual shift accident log books"
+    ],
+    "correctAnswer": "Civil actions, criminal proceedings, and the loss of their SIA licence"
+  },
+  {
+    "question": "When should physical intervention skills be deployed by a door supervisor?",
+    "options": [
+      "As a primary method to resolve minor customer misunderstandings quickly",
+      "As a last resort to protect someone, separate a trigger, or break away from harm",
+      "Whenever an external customer uses loud swearing or profanity in a queue",
+      "Immediately upon identifying any individual loitering near a VIP area"
+    ],
+    "correctAnswer": "As a last resort to protect someone, separate a trigger, or break away from harm"
+  },
+  {
+    "question": "Which act establishes that an employee is protected from being dismissed if they leave their place of work because they believe they are under a serious threat of attack?",
+    "options": [
+      "The Criminal Law Act 1967",
+      "The Employment Rights Act 1996 (Section 44)",
+      "The Private Security Industry Act 2001",
+      "The Licensing Act 2003"
+    ],
+    "correctAnswer": "The Employment Rights Act 1996 (Section 44)"
+  },
+  {
+    "question": "During any physical restraint event, what is the most critical biological factor a door supervisor must manage and monitor?",
+    "options": [
+      "The subject's ability to speak fluent English during an interaction",
+      "That nothing impedes the person's ability to breathe or their circulation",
+      "The proximity of the venue DJ booth to the incident zone",
+      "The baseline numerical tally count listed on the front entrance clicker"
+    ],
+    "correctAnswer": "That nothing impedes the person's ability to breathe or their circulation"
+  },
+  {
+    "question": "What physical sign displayed by a restrained subject indicates a state of asphyxia, requiring immediate release of the hold?",
+    "options": [
+      "Excessive skin sweating and a warm touch",
+      "Blueness around the lips, face, or nails",
+      "An increase in physical resistance and abnormal strength",
+      "Bizarre psychological delusions or hallucinations"
+    ],
+    "correctAnswer": "Blueness around the lips, face, or nails"
+  },
+  {
+    "question": "What operational rule regarding restraint duration must door supervisors always keep in mind to minimize safety risks?",
+    "options": [
+      "The shorter the restraint time, the more evidence can be collected on a BWC",
+      "The longer the restraint is used for, the greater the exposure to risks and complications",
+      "Ground restraints must be maintained continuously until an ambulance arrives",
+      "Restraint duration is irrelevant if the subject is exhibiting extreme fear"
+    ],
+    "correctAnswer": "The longer the restraint is used for, the greater the exposure to risks and complications"
+  },
+  {
+    "question": "Following employer security policies, using technology like CCTV, and ongoing workplace risk assessments are classified as what type of controls?",
+    "options": [
+      "Primary controls",
+      "Secondary controls",
+      "Restrictive methods",
+      "Defensive physical skills"
+    ],
+    "correctAnswer": "Primary controls"
+  },
+  {
+    "question": "What type of safety mechanisms are positive communication, staff presence deterrents, conflict management, and switching classified as?",
+    "options": [
+      "Primary controls",
+      "Secondary controls",
+      "Mechanical constraints",
+      "Ground restraint techniques"
+    ],
+    "correctAnswer": "Secondary controls"
+  },
+  {
+    "question": "What do defensive physical skills like position, stance, and boundaries enable a door supervisor to do without utilizing force?",
+    "options": [
+      "Recognise danger, avoid it, manage it, and react to it safely",
+      "Execute an indictable offence citizen's arrest sequence flawlessly",
+      "Enforce an age verification policy condition without checking photographic documents",
+      "Seize class A substances hidden inside a customer's wallet container"
+    ],
+    "correctAnswer": "Recognise danger, avoid it, manage it, and react to it safely"
+  },
+  {
+    "question": "Guides, deflections, blocks, escorting holds, and disengagement techniques are classified under which category?",
+    "options": [
+      "Primary structural policies",
+      "Physical intervention skills",
+      "Psychological de-escalation barriers",
+      "Secondary control deterrents"
+    ],
+    "correctAnswer": "Physical intervention skills"
+  },
+  {
+    "question": "Why are physical intervention incidents on the ground considered exceptionally dangerous?",
+    "options": [
+      "Because data protection regulations strictly prohibit ground-level filming",
+      "Because restraint-related deaths are more common during ground restraints",
+      "Because they automatically invalidate the venue premises licence criteria",
+      "Because they prevent the door supervisor from accessing radio channels"
+    ],
+    "correctAnswer": "Because restraint-related deaths are more common during ground restraints"
+  },
+  {
+    "question": "If a physical intervention forces an individual to the ground, what must the door supervisor do as soon as possible (ASAP)?",
+    "options": [
+      "Apply a standard mechanical or full restrictive container hold",
+      "Get the person back up into a seated or recovery position",
+      "Interrogate the individual regarding drug-misuse history logs",
+      "Search the ground area for misplaced personal belongings"
+    ],
+    "correctAnswer": "Get the person back up into a seated or recovery position"
+  },
+  {
+    "question": "What specific medical emergency can be triggered by head injuries, high temperatures, drug abuse, or metabolic acidosis?",
+    "options": [
+      "Positional asphyxiation syndrome",
+      "Acute behavioural disturbance (ABD)",
+      "Psychological barrier block",
+      "Hearsay trauma response"
+    ],
+    "correctAnswer": "Acute behavioural disturbance (ABD)"
+  },
+  {
+    "question": "Subjects suffering from Acute Behavioural Disturbance (ABD) are at a uniquely heightened biological risk for what cause of sudden death?",
+    "options": [
+      "Indirect discrimination trauma",
+      "Positional asphyxia when being physically restrained",
+      "An automated adrenaline block failure",
+      "A complete loss of physical motor skills"
+    ],
+    "correctAnswer": "Positional asphyxia when being physically restrained"
+  },
+  {
+    "question": "What pair of unique physical characteristics are commonly observed in individuals experiencing Acute Behavioural Disturbance (ABD)?",
+    "options": [
+      "Extreme passivity and cold skin to the touch",
+      "Incredible strength and a total resistance to pain-compliance techniques",
+      "A complete lack of hand gestures and whispered speech patterns",
+      "Hesitant posture movements and direct speech statements"
+    ],
+    "correctAnswer": "Incredible strength and a total resistance to pain-compliance techniques"
+  },
+  {
+    "question": "What condition can emerge from underlying mental illness or be drug-induced, resulting in extreme hallucinations, paranoia, or delusional fear?",
+    "options": [
+      "Asphyxia",
+      "Psychosis",
+      "Shock",
+      "Frustration escalation"
+    ],
+    "correctAnswer": "Psychosis"
+  },
+  {
+    "question": "What mechanical restriction prevents the ribcage from moving and the diaphragm from raising, typically caused by forceful weight or pressure on the torso?",
+    "options": [
+      "Acute behavioural disturbance",
+      "Positional (or restraint) asphyxia",
+      "A physical communication barrier",
+      "An adapted restraint trigger"
+    ],
+    "correctAnswer": "Positional (or restraint) asphyxia"
+  },
+  {
+    "question": "Which of the following body positions carries a high risk of causing positional asphyxia during a forceful restraint?",
+    "options": [
+      "Being held face up or face down on the floor, or slumped forward in a seated position",
+      "Standing at a standard safe distance between 0.5m and 1.2m away",
+      "Adopting a relaxed non-aggressive body stance within view of a CCTV camera",
+      "Moving an individual safely across an unobstructed level surface"
+    ],
+    "correctAnswer": "Being held face up or face down on the floor, or slumped forward in a seated position"
+  },
+  {
+    "question": "What immediate action must a security team take if a restrained subject exhibits any 'red flag' danger signs like laboured breathing or passivity?",
+    "options": [
+      "Maintain the hold securely until a police constable assumes formal custody",
+      "Employ de-escalation techniques or calming methods and call a first-aider or emergency services immediately",
+      "Execute a contact and cover tactical switch sequence to reset the hold",
+      "Transfer the subject into an enclosed room to preserve dignity boundaries"
+    ],
+    "correctAnswer": "Employ de-escalation techniques or calming methods and call a first-aider or emergency services immediately"
+  },
+  {
+    "question": "When briefing emergency medical services after a serious restraint incident, what explicit structural details must the door supervisor provide?",
+    "options": [
+      "The specific method and the exact duration of the restraint used",
+      "The national counter-terrorism threat level status for the local area",
+      "A complete summary of the venue's entry dress code policy criteria",
+      "The total number of internal customers currently monitored via clicker"
+    ],
+    "correctAnswer": "The specific method and the exact duration of the restraint used"
+  },
+  {
+    "question": "What ethical and legal responsibility do all security staff members hold if they witness a colleague utilizing unnecessary or excessive force?",
+    "options": [
+      "To remain passive and act strictly as a silent courtroom witness later",
+      "To challenge the unnecessary and excessive use of force by their colleague",
+      "To clear the immediate area of bystanders to preserve team reputation",
+      "To update the assignment instructions log sheets at the end of the shift"
+    ],
+    "correctAnswer": "To challenge the unnecessary and excessive use of force by their colleague"
+  },
+  {
+    "question": "What is an operational responsibility for every individual door supervisor involved in a physical intervention after the event concludes?",
+    "options": [
+      "They must complete a full report individually accounting for their own actions",
+      "They must log a collective team statement via a single earpiece radio channel",
+      "They must report the incident to an ICO practitioner within a 4-day window",
+      "They must clear a 100m cordon around the immediate scene layout"
+    ],
+    "correctAnswer": "They must complete a full report individually accounting for their own actions"
+  },
+  {
+    "question": "Why is it professionally important for door supervisors to regularly refresh and practice their physical intervention skills?",
+    "options": [
+      "To bypass the standard 3-year mandatory SIA individual renewal loop",
+      "To remain effective, safe, and legally up-to-date to prevent civil or criminal proceedings",
+      "To memorize unique statutory acts outside of standard health and safety rules",
+      "To eliminate the operational necessity of contact and cover team support"
+    ],
+    "correctAnswer": "To remain effective, safe, and legally up-to-date to prevent civil or criminal proceedings"
+  },
+  {
+    "question": "If an individual is unconscious but found to be breathing normally with no other life-threatening factors, what safety position should they be placed in?",
+    "options": [
+      "A slumped seated position",
+      "The recovery position",
+      "A face-down flat position",
+      "A standing chest-supported position"
+    ],
+    "correctAnswer": "The recovery position"
+  },
+  {
+    "question": "When should a door supervisor initiate cardiopulmonary resuscitation (CPR) or deploy an automated external defibrillator?",
+    "options": [
+      "Whenever a subject enters a state of psychological confusion or disorientation",
+      "When a person shows no signs of life, or is unconscious, unresponsive, and not breathing normally",
+      "Immediately upon discovering an individual suffering from a basic drug overdose sweat reaction",
+      "When a restrained customer complains verbally that they are struggling to breathe"
+    ],
+    "correctAnswer": "When a person shows no signs of life, or is unconscious, unresponsive, and not breathing normally"
+  },
+  {
+    "question": "What action checklist should a door supervisor use during physical intervention safety monitoring to ensure basic vital signs are checked?",
+    "options": [
+      "The TACT assess model",
+      "The ABC check (Airway, Breathing, Circulation)",
+      "The HOT package protocol",
+      "The LITE handling checklist"
+    ],
+    "correctAnswer": "The ABC check (Airway, Breathing, Circulation)"
+  }
+]

@@ -1,0 +1,522 @@
+[
+  {
+    "question": "According to the definition, a door supervisor is anyone who provides a security service at any premises, building, or event licensed to do what?",
+    "options": [
+      "Host live sporting events",
+      "Sell alcohol to the public",
+      "Provide overnight accommodation",
+      "Host public political debates"
+    ],
+    "correctAnswer": "Sell alcohol to the public"
+  },
+  {
+    "question": "Which specific section of the Offences Against the Person Act 1861 defines Assault (Grievous Bodily Harm with intent)?",
+    "options": [
+      "Section 18",
+      "Section 20",
+      "Section 39",
+      "Section 47"
+    ],
+    "correctAnswer": "Section 18"
+  },
+  {
+    "question": "What is the equivalent classification of Assault (GBH) under Section 20 of the Offences Against the Person Act 1861 in Scottish law?",
+    "options": [
+      "Assault (common law)",
+      "Aggravated assault (serious) (common law)",
+      "Vandalism",
+      "Reckless endangerment"
+    ],
+    "correctAnswer": "Aggravated assault (serious) (common law)"
+  },
+  {
+    "question": "Under Section 47 of the Offences Against the Person Act 1861, what offence is committed when an assault occasions actual bodily harm?",
+    "options": [
+      "Common assault",
+      "Battery",
+      "Assault (ABH)",
+      "Robbery"
+    ],
+    "correctAnswer": "Assault (ABH)"
+  },
+  {
+    "question": "Under Section 39 of the Criminal Justice Act 1988, an offence of common assault is committed where a person either assaults another or commits what?",
+    "options": [
+      "Wounding",
+      "Battery",
+      "Fraud",
+      "Trespass"
+    ],
+    "correctAnswer": "Battery"
+  },
+  {
+    "question": "What piece of legislation defines the offence of Rape in England and Wales?",
+    "options": [
+      "Sexual Offences Act 2003 (Section 1(1))",
+      "Sexual Offences (Scotland) Act 2009",
+      "Theft Act 1968",
+      "Criminal Justice Act 1988"
+    ],
+    "correctAnswer": "Sexual Offences Act 2003 (Section 1(1))"
+  },
+  {
+    "question": "Criminal damage by fire is legally referred to as what?",
+    "options": [
+      "Arson",
+      "Malicious mischief",
+      "Vandalism",
+      "Reckless endangerment"
+    ],
+    "correctAnswer": "Arson"
+  },
+  {
+    "question": "What is the key element required immediately before or at the time of stealing for the crime to be classified as Robbery under Section 8(1) of the Theft Act 1968?",
+    "options": [
+      "The use or threat of force on any person",
+      "Entering a building as a trespasser",
+      "A false representation or abuse of position",
+      "The use of an offensive weapon"
+    ],
+    "correctAnswer": "The use or threat of force on any person"
+  },
+  {
+    "question": "Entering a building or part of a building as a trespasser with the intent to steal, inflict GBH, or cause unlawful damage constitutes which offence?",
+    "options": [
+      "Robbery",
+      "Theft",
+      "Burglary",
+      "Fraud"
+    ],
+    "correctAnswer": "Burglary"
+  },
+  {
+    "question": "Under the Fraud Act 2006, what are the three distinct ways a person can commit fraud?",
+    "options": [
+      "By false representation, by failing to disclose information, or by abuse of position",
+      "By conversion, by identity theft, or by malicious mischief",
+      "By embezzlement, by forgery, or by housebreaking",
+      "By trespass, by burglary, or by shoplifting"
+    ],
+    "correctAnswer": "By false representation, by failing to disclose information, or by abuse of position"
+  },
+  {
+    "question": "Under Section 1 of the Prevention of Crime Act 1953, it is an offence to carry an offensive weapon in what type of place without lawful authority or reasonable excuse?",
+    "options": [
+      "Any private dwelling",
+      "A public place",
+      "A commercial warehouse only",
+      "A police station"
+    ],
+    "correctAnswer": "A public place"
+  },
+  {
+    "question": "Under Section 139 of the Criminal Justice Act 1988, a folding pocket knife is considered a bladed article if its cutting edge exceeds what length?",
+    "options": [
+      "2 inches (5.08 cm)",
+      "3 inches (7.62 cm)",
+      "4 inches (10.16 cm)",
+      "5 inches (12.70 cm)"
+    ],
+    "correctAnswer": "3 inches (7.62 cm)"
+  },
+  {
+    "question": "Which of the following is classified as an weapon 'made specifically to cause injury'?",
+    "options": [
+      "A razor card",
+      "A knuckle-duster",
+      "A broken bottle",
+      "A screwdriver"
+    ],
+    "correctAnswer": "A knuckle-duster"
+  },
+  {
+    "question": "What category of weapon do everyday items like a broken bottle or a home-made knife fall under?",
+    "options": [
+      "Made weapons",
+      "Adapted weapons",
+      "Intended weapons",
+      "Statutory weapons"
+    ],
+    "correctAnswer": "Adapted weapons"
+  },
+  {
+    "question": "What category of weapon do unadapted everyday items like hammers, screwdrivers, or baseball bats fall under if they are brought to cause injury?",
+    "options": [
+      "Made weapons",
+      "Adapted weapons",
+      "Intended weapons",
+      "Prohibited weapons"
+    ],
+    "correctAnswer": "Intended weapons"
+  },
+  {
+    "question": "What legal right do door supervisors have to forcibly search someone without their consent?",
+    "options": [
+      "They have full statutory powers under PACE",
+      "They have the same powers as a police constable",
+      "They have no legal or statutory right to search without permission",
+      "They can search anyone inside a VIP area automatically"
+    ],
+    "correctAnswer": "They have no legal or statutory right to search without permission"
+  },
+  {
+    "question": "What is a potential legal consequence of searching a customer without obtaining necessary consent?",
+    "options": [
+      "The door supervisor receives an automated fine from the SIA",
+      "Criminal proceedings for assault can be taken against the door supervisor",
+      "The venue premises licence is automatically revoked permanently",
+      "The customer is fined for non-compliance"
+    ],
+    "correctAnswer": "Criminal proceedings for assault can be taken against the door supervisor"
+  },
+  {
+    "question": "If a venue utilizes a 'point of entry' search policy as a condition of admission, where must this policy be communicated?",
+    "options": [
+      "Printed strictly on the back of employee badges",
+      "Clearly displayed at the entrance to explain the requirements to customers",
+      "Orally communicated to the local authority environment practitioner only",
+      "Kept exclusively inside the manager's secure safe"
+    ],
+    "correctAnswer": "Clearly displayed at the entrance to explain the requirements to customers"
+  },
+  {
+    "question": "What are the three classifications regarding when and how often searches can be carried out?",
+    "options": [
+      "General, Random, or Specific",
+      "Routine, Mandatory, or Forced",
+      "Admissions, Post-entry, or Ejection",
+      "Public, Private, or Tactical"
+    ],
+    "correctAnswer": "General, Random, or Specific"
+  },
+  {
+    "question": "What is the recommended best-practice sequence when conducting a thorough body search?",
+    "options": [
+      "Start from the feet at the back and work upwards, then move to the front",
+      "Search the bags first, then check the shoes and waistband only",
+      "Start from the top at the front and work downwards, then repeat the process from behind",
+      "Search only high-risk hidden zones like boots and inner jackets"
+    ],
+    "correctAnswer": "Start from the top at the front and work downwards, then repeat the process from behind"
+  },
+  {
+    "question": "What option should a door supervisor consider if they have any concerns regarding the gender or age of a person requiring a search?",
+    "options": [
+      "A forced electronic wand scan",
+      "Self-searching (asking the person to empty their pockets and remove outer jackets)",
+      "Refusing entry without offering any alternative resolution",
+      "Executing a standard opposite-sex body search within view of a colleague"
+    ],
+    "correctAnswer": "Self-searching (asking the person to empty their pockets and remove outer jackets)"
+  },
+  {
+    "question": "Closing checks carried out by a door supervisor alongside the duty manager must ensure that no patrons are left hidden or asleep in which specific areas?",
+    "options": [
+      "Main dance floor bars",
+      "Toilets, VIP areas, or stow-away spaces",
+      "The front entrance queuing barriers",
+      "Designated outdoor smoking zones"
+    ],
+    "correctAnswer": "Toilets, VIP areas, or stow-away spaces"
+  },
+  {
+    "question": "What name is given to specialized hardware tools used by door supervisors to assist in finding hidden metal objects during a search?",
+    "options": [
+      "Archway metal detectors (AMDs) or search wands",
+      "Body-worn data protectors",
+      "Radio frequency triggers",
+      "Tally counters"
+    ],
+    "correctAnswer": "Archway metal detectors (AMDs) or search wands"
+  },
+  {
+    "question": "Which of the following represents a valid option for a door supervisor who finds a small wrap of suspected Class A cocaine during an entry search, depending on venue policy?",
+    "options": [
+      "Confiscate the substance and allow the customer inside with a warning",
+      "Seize the drug, arrest the customer under indictable offence powers, and call the police",
+      "Destroy the substance immediately at the point of entry without recording it",
+      "Fine the customer £90 on-the-spot on behalf of the venue"
+    ],
+    "correctAnswer": "Seize the drug, arrest the customer under indictable offence powers, and call the police"
+  },
+  {
+    "question": "What is a secure storage container used on licensed premises specifically to hold found or seized illicit needles and sharps?",
+    "options": [
+      "A drugs amnesty box",
+      "A sharps box",
+      "A sanitary bin",
+      "A contamination bag"
+    ],
+    "correctAnswer": "A sharps box"
+  },
+  {
+    "question": "Under the Misuse of Drugs Act 1971, controlled drugs are categorized into how many classes based on their toxicity, prevalence of use, and danger to society?",
+    "options": [
+      "Two classes (A and B)",
+      "Three classes (A, B, and C)",
+      "Four classes (A, B, C, and D)",
+      "Five classes (1, 2, 3, 4, and 5)"
+    ],
+    "correctAnswer": "Three classes (A, B, and C)"
+  },
+  {
+    "question": "Crack cocaine, heroin, LSD, MDMA (ecstasy), and magic mushrooms belong to which category of controlled drugs?",
+    "options": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Medicines Act restricted"
+    ],
+    "correctAnswer": "Class A"
+  },
+  {
+    "question": "Amphetamines, ketamine, and cannabis are legally classified under which category of illegal drugs?",
+    "options": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Legal Highs"
+    ],
+    "correctAnswer": "Class B"
+  },
+  {
+    "question": "Tranquillisers, anabolic steroids, GHB, and Rohypnol are classified as which category of controlled drugs?",
+    "options": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Medicines Act prescriptions"
+    ],
+    "correctAnswer": "Class C"
+  },
+  {
+    "question": "What term refers to items discovered on a premises such as magazine paper wraps, small self-seal bags, torn cigarette packets, or syringes?",
+    "options": [
+      "Real evidence exhibits",
+      "Drugs litter",
+      "Forensic waste",
+      "Amnesty deposits"
+    ],
+    "correctAnswer": "Drugs litter"
+  },
+  {
+    "question": "What type of evidence is defined as something that has been seen, heard, or experienced firsthand by the person relating it to the court?",
+    "options": [
+      "Direct evidence",
+      "Circumstantial evidence",
+      "Hearsay",
+      "Documentary evidence"
+    ],
+    "correctAnswer": "Direct evidence"
+  },
+  {
+    "question": "What type of evidence is presumptive or indirect evidence that supports an inference or presumption of guilt by proving secondary facts?",
+    "options": [
+      "Direct evidence",
+      "Circumstantial evidence",
+      "Oral evidence",
+      "Real evidence"
+    ],
+    "correctAnswer": "Circumstantial evidence"
+  },
+  {
+    "question": "If a witness relates information in court about an offence that they heard another person say, but do not know to be true themselves, this evidence is classified as what?",
+    "options": [
+      "Direct evidence",
+      "Documentary evidence",
+      "Hearsay",
+      "Forensic evidence"
+    ],
+    "correctAnswer": "Hearsay"
+  },
+  {
+    "question": "Any drawn, written, or printed document in any form (such as a door supervisor's notebook or CCTV footage) that communicates a message is called what?",
+    "options": [
+      "Oral evidence",
+      "Documentary evidence",
+      "Real evidence",
+      "Forensic evidence"
+    ],
+    "correctAnswer": "Documentary evidence"
+  },
+  {
+    "question": "Weapons or drugs found by door supervisors and produced as an exhibit to the court are examples of what type of evidence?",
+    "options": [
+      "Hearsay",
+      "Oral evidence",
+      "Real evidence",
+      "Circumstantial evidence"
+    ],
+    "correctAnswer": "Real evidence"
+  },
+  {
+    "question": "Scientific evidence such as fingerprints, DNA, blood, or hair used to link suspects to crime scenes is called what?",
+    "options": [
+      "Real evidence",
+      "Documentary evidence",
+      "Forensic evidence",
+      "Oral evidence"
+    ],
+    "correctAnswer": "Forensic evidence"
+  },
+  {
+    "question": "What is the maximum prison sentence at a Crown Court for committing the serious criminal offence of perjury (wilfully making a false statement as a sworn witness)?",
+    "options": [
+      "Up to 1 year",
+      "Up to 3 years",
+      "Up to 5 years",
+      "Up to 7 years"
+    ],
+    "correctAnswer": "Up to 7 years"
+  },
+  {
+    "question": "How many main licensing objectives form the absolute focus of the Licensing Act 2003?",
+    "options": [
+      "2 objectives",
+      "4 objectives",
+      "6 objectives",
+      "9 objectives"
+    ],
+    "correctAnswer": "4 objectives"
+  },
+  {
+    "question": "Which of the following is one of the four core licensing objectives established under the Licensing Act 2003?",
+    "options": [
+      "The promotion of local tourism",
+      "The prevention of public nuisance",
+      "The collection of retail business taxes",
+      "The enforcement of professional dress codes"
+    ],
+    "correctAnswer": "The prevention of public nuisance"
+  },
+  {
+    "question": "Which document, issued by the local licensing authority, allows a specific premises to be used for licensable activities?",
+    "options": [
+      "Personal licence",
+      "Premises licence",
+      "Assignment Instruction (A.I.)",
+      "SIA Business Registration"
+    ],
+    "correctAnswer": "Premises licence"
+  },
+  {
+    "question": "Who is the individual designated as the main point of accountability for the day-to-day running of a licensed premises?",
+    "options": [
+      "The Chief Constable",
+      "The Designated Premises Supervisor (DPS)",
+      "The Head Door Supervisor",
+      "The Licensing Authority Officer"
+    ],
+    "correctAnswer": "The Designated Premises Supervisor (DPS)"
+  },
+  {
+    "question": "A venue's maximum capacity figure is primarily calculated and enforced based on what safety factor?",
+    "options": [
+      "The number of available seats inside the bar area",
+      "The total square footage of the external smoking zone",
+      "How many people can be safely evacuated from the premises in an emergency",
+      "The total number of staff members on shift at the time"
+    ],
+    "correctAnswer": "How many people can be safely evacuated from the premises in an emergency"
+  },
+  {
+    "question": "What legal power do police officers have regarding standard entry and search of licensed premises under the Licensing Act 2003?",
+    "options": [
+      "They can enter and search at any time, do not need a warrant, and can use reasonable force",
+      "They must provide 24 hours written notice to the DPS before entering",
+      "They require a signed Crown Court warrant to access public bar zones",
+      "They can only enter if invited inside by a licensed door supervisor"
+    ],
+    "correctAnswer": "They can enter and search at any time, do not need a warrant, and can use reasonable force"
+  },
+  {
+    "question": "The police hold the statutory power to immediately close a specific licensed premises due to disorder or noise risks for up to how long?",
+    "options": [
+      "12 hours",
+      "24 hours",
+      "48 hours",
+      "7 days"
+    ],
+    "correctAnswer": "24 hours"
+  },
+  {
+    "question": "If a premises licence holder is caught selling alcohol to individuals under the age of 18 on two separate occasions within a 3-month period, what penalty can be faced?",
+    "options": [
+      "A fixed penalty notice of exactly £90 only",
+      "An unlimited fine and a licence suspension for up to 3 months",
+      "An automatic permanent lifetime ban from working in security",
+      "A standard 6-month mandatory prison sentence"
+    ],
+    "correctAnswer": "An unlimited fine and a licence suspension for up to 3 months"
+  },
+  {
+    "question": "What is the single legal exception allowing a 16 or 17-year-old to consume select alcohol on a licensed premises?",
+    "options": [
+      "If they are drinking beer, wine, or cider bought by an adult, consumed with a table meal, and accompanied by the adult",
+      "If they are attending an official private birthday celebration in a VIP lounge",
+      "If they are accompanied by a fully licensed SIA door supervisor",
+      "There are absolutely no exceptions under any circumstances"
+    ],
+    "correctAnswer": "If they are drinking beer, wine, or cider bought by an adult, consumed with a table meal, and accompanied by the adult"
+  },
+  {
+    "question": "What does the acronym 'LADS' stand for when evaluating whether to execute an age verification check on a customer?",
+    "options": [
+      "Look, Assess, Decide, Sure?",
+      "Listen, Ask, Document, Search",
+      "Licence, Age, Details, Signature",
+      "Lawful, Authorized, Designated, Secure"
+    ],
+    "correctAnswer": "Look, Assess, Decide, Sure?"
+  },
+  {
+    "question": "What operation is being conducted when a person under 18 is legally sent into a premises by the police or Trading Standards to buy alcohol to check law compliance?",
+    "options": [
+      "Hostile reconnaissance testing",
+      "Test purchasing",
+      "Admissions auditing",
+      "Licensing verification review"
+    ],
+    "correctAnswer": "Test purchasing"
+  },
+  {
+    "question": "What is the statutory fine threshold for knowingly allowing disorderly conduct to take place on a licensed premises?",
+    "options": [
+      "Up to £90",
+      "Up to £500",
+      "Up to £1,000",
+      "An unlimited court fine"
+    ],
+    "correctAnswer": "Up to £1,000"
+  },
+  {
+    "question": "Under the Policing and Crime Act 2009, a premises must hold a specialized sex establishment licence if profit-based entertainment involves nudity or what activity?",
+    "options": [
+      "Late-night DJ performances",
+      "Lap dancing",
+      "Regulated multi-chance poker tournaments",
+      "Selling tobacco products indoors"
+    ],
+    "correctAnswer": "Lap dancing"
+  },
+  {
+    "question": "What hardware device is explicitly used by door supervisors to count numbers of customers entering and exiting a venue to track capacity metrics?",
+    "options": [
+      "A search wand",
+      "An automated radio relay",
+      "A tally counter",
+      "An archway detector"
+    ],
+    "correctAnswer": "A tally counter"
+  },
+  {
+    "question": "What specific phonetic numbers are pronounced as 'Tree', 'Fower', 'Fife', and 'Niner' under standard radio protocol?",
+    "options": [
+      "2, 4, 5, 9",
+      "3, 4, 5, 9",
+      "3, 4, 6, 9",
+      "3, 5, 8, 9"
+    ],
+    "correctAnswer": "3, 4, 5, 9"
+  }
+]
